@@ -1,0 +1,370 @@
+* {
+    font-family: sans-serif;
+}
+
+body {
+    background-color: rgb(238, 235, 235);
+}
+
+.main-div {
+    width: 100%;
+    /* position: relative; */
+    display: flex;
+    /* flex-direction: row; */
+}
+
+/* left div start */
+.left-div {
+    /* position: absolute; */
+    margin-left: 40px;
+    width: 25%;
+    box-sizing: border-box;
+}
+
+.heading {
+    font-size: xx-large;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+   margin-left: 80px;
+}
+
+.search-car-code button{
+    background-color: black;
+    height:1cm ;
+    color: white;
+    border-radius: 5px;
+}
+.search-car-code {
+    margin-left: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: small;
+   
+}
+.search-car-code input{
+    width: 150%;
+    height: 1cm;
+    background: transparent;
+    margin-bottom: 10px;
+}
+
+fieldset {
+    /* width: 50px; */
+    border: none;
+
+}
+
+fieldset p {
+    margin-bottom: 20px;
+}
+
+fieldset button {
+    height: 30px;
+    width: 250px;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+
+
+.right-div {
+    width: 75%;
+    /* left: 240px; */
+    margin-top: 10px;
+    /* grid-template-columns: 100%; */
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.root2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.root2 button {
+    background: transparent;
+    margin-top: 40px;
+}
+
+
+.root3 {
+    height: 54px;
+    margin: 30px;
+    margin-left: 9%;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.root3 button {
+    height: 42px;
+    margin-left: 450px;
+
+}
+
+.root4 {
+    height: 54px;
+    margin: 30px;
+    margin-left: 9%;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.root4 button {
+    height: 42px;
+    margin-left: 450px;
+
+}
+
+.first-div {
+    margin-top: 0%;
+}
+.first-div img:hover{
+   width: 370px;
+    height: 210px; 
+    filter: drop-shadow(2px 8px rgb(149, 6, 221));  
+}
+
+.second-div {
+    padding: 0%;
+    position: static;
+}
+
+.third-div {
+    padding: 0px;
+    position: static;
+    
+}
+
+.Suv-card1,
+.Suv-card2,
+.Suv-card3,
+.Suv-card4,
+.Suv-card5,
+.Suv-card6 {
+    width: 40%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 60px;
+    padding-top: 0%;
+}
+
+/* .Suv-card2 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Suv-card3 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Suv-card4 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Suv-card5 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Suv-card6 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+} */
+
+.Coupe-card1,.Coupe-card2,.Coupe-card3,.Coupe-card4,.Coupe-card5,.Coupe-card6,.Coupe-card7 {
+    width: 40%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 60px;
+    padding-top: 0%;
+}
+
+/* .Coupe-card2 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Coupe-card3 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Coupe-card4 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Coupe-card5 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Coupe-card6 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+}
+
+.Coupe-card7 {
+    width: 35%;
+    height: 370px;
+    background-color: white;
+    margin: 10px;
+    padding: 30px;
+    padding-bottom: 50px;
+    border-radius: 20px;
+} */
+
+.Suv-demo1,.Suv-demo2,.Suv-demo3 {
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+/* .Suv-demo2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.Suv-demo3 {
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+} */
+
+.Coupe-demo1,.Coupe-demo2,.Coupe-demo3,.Coupe-demo4 {
+    /* width: 50%; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+
+/* .Coupe-demo2 {
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.Coupe-demo3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.Coupe-demo4 {
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+} */
+
+.th-div1 {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(222, 221, 221, 0.768);
+    display: flex;
+    overflow: hidden;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 8px;
+}
+.r31311{
+    font-size: small;
+}
+.r31312{
+    font-size: small;
+}
+.r31313{
+    font-size: small;
+}
+
+.Suv {
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    gap: 20px;
+}
+
+.Coupe {
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    gap: 20px;
+}

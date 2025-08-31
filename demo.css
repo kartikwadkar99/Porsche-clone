@@ -1,0 +1,130 @@
+body {
+    width: 100%;
+    height: auto;
+    background-color: rgb(238, 235, 235);
+}
+
+.root3 {
+    /* background-color: rgb(245, 248, 248); */
+    width: 85%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px;
+    color: white;
+}
+.cayman-demo1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cayman-card1{
+    width: 30%;
+    height: 390px;
+    background-color: white;
+    margin: 10px;
+    padding: 40px;
+    padding-top: 0%;
+    border-radius: 20px;
+}
+.cayman-card2{
+    width: 30%;
+    height: 390px;
+    background-color: white;
+    margin: 10px;
+    padding: 40px;
+    padding-top: 0%;
+    border-radius: 20px;
+
+}
+.cayman-card3{
+    width: 30%;
+    height: 390px;
+    background-color: white;
+    margin: 10px;
+    padding: 40px;
+    padding-top: 0%;
+    border-radius: 20px;
+
+}.cayman-card4{
+    width: 30%;
+    height: 390px;
+    background-color: white;
+    margin: 10px;
+    padding: 40px;
+    padding-top: 0%;
+    border-radius: 20px;
+
+}
+.boxster-card2{
+    width: 30%;
+    height: 390px;
+    background-color: white;
+    margin: 10px;
+    padding: 40px;
+    padding-top: 0%;
+    border-radius: 20px;
+}
+.boxster-card3{
+    width: 30%;
+    height: 390px;
+    background-color: white;
+    margin: 10px;
+    padding: 40px;
+    padding-top: 0%;
+    border-radius: 20px;
+}
+.caymanGT-card1{
+    width: 30%;
+    height: 390px;
+    background-color: white;
+    margin: 10px;
+    padding: 40px;
+    padding-top: 0%;
+    border-radius: 20px;
+}
+.spyder-card1{
+    width: 30%;
+    height: 390px;
+    background-color: white;
+    margin: 10px;
+    padding: 40px;
+    padding-top: 0%;
+    border-radius: 20px;
+}
+
+
+
+/* .r313{
+padding: 20px;
+} */
+.th-div1 {
+    padding: 10px;
+    width: 90%;
+    display: flex;
+    align-content: space-evenly;
+    background-color: rgb(188, 185, 185);
+    border-radius: 10px;
+
+}
+
+.root4 {
+    /* background-color: aqua; */
+    width: 80%;
+    display: flex;
+    align-items: center;
+
+}
+
+.root32 {
+    width: 40%;
+    background-color: white;
+    height: auto;
+    margin-left: 10%;
+}
+
+.r3132 {
+    display: flex;
+
+}
